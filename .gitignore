@@ -1,0 +1,8 @@
+## Ignore Visual Studio temporary files, build results, and
+.vs/
+x64/
+*.vcxproj.user
+*.vcxproj.filters
+*.ilk
+*.exe.recipe
+.claudiaideconfig
